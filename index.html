@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Beauty  Salon</title>
+  <link rel="icon" href="Grace beauty salon main.png" type="image/x-icon">
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <header>
+     <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div class="nav-center">
+      <div class="logo">Grace Beauty Salon</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="ourservices.html"><i class="fas fa-spa"></i>Our Services</a></li>
+        <li><a href="aboutus.html"><i class="fas fa-users"></i> About Us</a></li>
+        <li><a href="contactus.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+  </header>
+<section class="hero">
+  <div class="hero-text">
+    <h2 style="color: #b03060;">With Grace, all styles are possible!</h2 style>
+    <p>Experience elegance, comfort, and transformation. Where beauty meets grace and grace meets customers.
+      Here at grace, we aim at transforming your look to fit perfectly with who you are ,bringing out an authenic
+      sense of beauty and fashion.
+      <hr>
+      <a href="ourservices.html" class="btn">Our Services</a>
+    </p>
+    
+  </div>
+  <div class="hero-image">
+
+  </div>
+</section>
+<script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+<section class="gallery-grid">
+  <h3> Grace Beauty Gallery</h3>
+  <div class="grid-container">
+    <div class="grid-item"><img src="Hair styles 1.jpg" alt="Style 1"></div>
+    <div class="grid-item"><img src="Hair Styles 2.jpg" alt="Style 2"></div>
+    <div class="grid-item"><img src="Hair Styles 3.jpg." alt="Style 3"></div>
+    <div class="grid-item"><img src="Hair styles 4.jpg" alt="Style 4"></div>
+    <div class="grid-item"><img src="Hair styles 5.jpg" alt="Style 5"></div>
+    <div class="grid-item"><img src="Hair styles 6.jpg" alt="Style 6"></div>
+      <div class="grid-item"><img src="Hair styles 1.jpg" alt="Style 5"></div>
+    <div class="grid-item"><img src="Hair Styles 2.jpg" alt="Style 6"></div>
+  </div>
+</section>
+
+  <section class="about">
+    <h3>No style is immposible with Grace!</h3>
+    <p>Located in konge, Kampala, we offer premium services in hair styling. Our salon is equipped and designed to welcome everyone—from toddlers to grandparents.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Grace Beauty Salon Uganda | Designed for every generation</p>
+  </footer>
+</body>
+</html>
